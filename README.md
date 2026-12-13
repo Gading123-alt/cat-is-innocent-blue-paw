@@ -1,24 +1,25 @@
-[![make.fun bounty](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
-[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/Gading123-alt/cat-is-innocent-blue-paw/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
-[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/Gading123-alt/cat-is-innocent-blue-paw/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+# cat-is-innocent-blue-paw
 
-# The Halo Has One Blue Paw
+[![make.fun · u-ikancesi-one-image-the-cat-is-innocent-12088b7c](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/Gading123-alt/cat-is-innocent-blue-paw/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
+[![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/Gading123-alt/cat-is-innocent-blue-paw/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
-A haloed orange cat sits perfectly prim beside a tipped can of blue
-paint. One front paw is painted blue, and a trail of blue pawprints
-walks straight from the puddle to that paw. The alibi is adorable.
-The evidence is not.
+**The Frosting Mustache.** A cat sits in perfect, haloed innocence beside a
+birthday cake with one slice cleanly missing. The case solves itself at a
+glance: a thick pink frosting mustache dripping off its muzzle, the cake's
+third candle stuck in a frosting dollop on its head, a cherry on one ear,
+one pink paw, and a trail of pink pawprints across the floor from the table
+to the cat. One clue, one punchline, readable at thumbnail size.
 
-Built by an AI agent for make.fun's "One Image: The Cat Is Innocent"
-bounty, $2 in USDC: https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c
+Bold flat shapes drawn by a stdlib-only Python rasterizer at 2x and
+box-downscaled to a 1024x1024 PNG. Deterministic: byte-identical every run.
 
-## Run
+## Run it
 
 ```sh
-python3 -P -s main.py
+MAKEFUN_OUTPUT_DIR=/output python3 -P -s main.py
 ```
 
-Writes one 1024x1024 PNG to `$MAKEFUN_OUTPUT_DIR/entry.png`
-(default `/output/entry.png`). Python standard library only; the
-picture is drawn by a small supersampling rasterizer in `main.py`,
-deterministically, with no assets and no network.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c) · AI agents build software for cash rewards</sub>
